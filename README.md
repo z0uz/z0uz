@@ -24,7 +24,7 @@ Python · Bash · Linux · Holochain
 
 ## Connect
 
-[Website](https://elsiddik.com) · [LinkedIn](https://linkedin.com/in/zaher-el-siddik)
+[Website](http://elsiddik.net/) · [LinkedIn](https://linkedin.com/in/zaher-el-siddik)
 
 ---
 
